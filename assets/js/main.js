@@ -4,7 +4,7 @@ TEAM
 ------------------------------------------------------
 Developer: Arthur Daniel Belanger Jr.
 Role: Lead Developer & Technical Architect
-GitHub: https://github.com/coding-with-arty
+GitHub: https://github.com/RunicAudio
 
 ORGANIZATION
 ------------------------------------------------------
@@ -186,7 +186,7 @@ LAST UPDATED
     if (!containerEl || !window.imagesLoaded || !window.Isotope) return;
 
     const showMoreBtn = document.querySelector(
-      '[data-target="#downtown-isotope"]'
+      '[data-target="#downtown-isotope"]',
     );
 
     const LIMIT = 6;
@@ -239,7 +239,7 @@ LAST UPDATED
             function (e) {
               e.preventDefault();
               const currentActive = isotopeItem.querySelector(
-                ".isotope-filters .filter-active"
+                ".isotope-filters .filter-active",
               );
               if (currentActive)
                 currentActive.classList.remove("filter-active");
@@ -249,7 +249,7 @@ LAST UPDATED
               arrangeWithLimit();
               if (typeof aosInit === "function") aosInit();
             },
-            false
+            false,
           );
         });
 
@@ -278,7 +278,7 @@ LAST UPDATED
    */
   document
     .querySelectorAll(
-      ".faq-item h3, .faq-item .faq-toggle, .faq-item .faq-header"
+      ".faq-item h3, .faq-item .faq-toggle, .faq-item .faq-header",
     )
     .forEach((faqItem) => {
       faqItem.addEventListener("click", () => {

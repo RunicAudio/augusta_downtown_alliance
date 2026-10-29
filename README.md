@@ -8,7 +8,7 @@ The official website for the **Augusta Downtown Alliance**, designed to promote 
 
 This repository contains the full source code for the live website. It is publicly accessible and connected to GitHub—**any push to the main branch automatically deploys and updates the live site**.
 
-Developed and maintained by **Arthur Belanger (coding-with-arty)** in partnership with the **Augusta Downtown Alliance**.
+Developed and maintained by **Arthur Belanger (RunicAudio)** in partnership with the **Augusta Downtown Alliance**.
 
 ---
 
@@ -95,7 +95,7 @@ This structure supports clean URLs (e.g. `/events-calendar/`) and simplifies lon
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/coding-with-arty/augusta_downtown_alliance.git
+git clone https://github.com/RunicAudio/augusta_downtown_alliance.git
 cd augusta_downtown_alliance
 ```
 
@@ -134,14 +134,16 @@ This project is designed to accept contributions from both developers **and non-
 ### 🔹 Option 1: Submit an Issue (Recommended)
 
 Use this for:
+
 - Reporting bugs or broken pages
 - Submitting new events
 - Updating business listings
 - General feedback
 
 **Steps:**
+
 1. Go to the Issues page:
-   https://github.com/coding-with-arty/augusta_downtown_alliance/issues
+   https://github.com/RunicAudio/augusta_downtown_alliance/issues
 2. Click **"New Issue"**
 3. Select the appropriate template
 4. Fill out the form and submit
@@ -172,6 +174,7 @@ For users comfortable editing files:
 4. Open a Pull Request
 
 Examples of contributions:
+
 - Fixing typos or broken links
 - Updating business or event information
 - Improving layout or performance
@@ -190,8 +193,9 @@ Examples of contributions:
 
 ### 💡 Tip for Non-Developers
 
-If you’re unsure what to do, **use the Issue system**.  
+If you’re unsure what to do, **use the Issue system**.
 It’s specifically designed to guide you through submitting updates without needing technical knowledge.
+
 ---
 
 ## 🧾 License
@@ -206,7 +210,7 @@ You are free to use, modify, and distribute this code with proper attribution.
 
 ## 🧩 Credits
 
-- **Developer:** Arthur Belanger (https://github.com/coding-with-arty)
+- **Developer:** Arthur Belanger (https://github.com/RunicAudio)
 - **Organization:** https://www.augustadowntown.com/
 - Built as a volunteer initiative supporting downtown revitalization, local businesses, and community engagement.
 
@@ -228,5 +232,5 @@ Potential enhancements include:
 
 For questions, feedback, or collaboration:
 
-- **GitHub:** https://github.com/coding-with-arty
+- **GitHub:** https://github.com/RunicAudio
 - **Organization:** https://www.augustadowntown.com/
